@@ -1,0 +1,210 @@
+import React from "react";
+
+// SmartTime HR Tech - Single File React Component (Tailwind CSS)
+// Usage: Place this component in your React app (e.g., App.jsx) and ensure Tailwind CSS is configured.
+
+export default function SmartTimeWebsite() {
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-800 font-sans">
+      {/* NAV */}
+      <header className="bg-white shadow-sm">
+        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <div className="w-12 h-12 rounded-lg bg-slate-800 flex items-center justify-center text-white font-semibold">ST</div>
+            <div>
+              <h1 className="text-lg font-bold">SmartTime HR Tech</h1>
+              <p className="text-xs text-gray-500">Kronos / Workforce Management Specialists</p>
+            </div>
+          </div>
+
+          <nav className="hidden md:flex items-center gap-8 text-sm">
+            <a href="#services" className="hover:text-slate-700">Services</a>
+            <a href="#pricing" className="hover:text-slate-700">Pricing</a>
+            <a href="#about" className="hover:text-slate-700">About</a>
+            <a href="#contact" className="text-white bg-slate-800 px-4 py-2 rounded-md shadow">Contact</a>
+          </nav>
+
+          <button className="md:hidden p-2 bg-slate-100 rounded-md">Menu</button>
+        </div>
+      </header>
+
+      {/* HERO */}
+      <main className="max-w-7xl mx-auto px-6 py-16">
+        <section className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <div>
+            <h2 className="text-4xl font-extrabold leading-tight">Kronos experts — keeping your workforce accurate, compliant, and efficient.</h2>
+            <p className="mt-4 text-gray-600">SmartTime HR Tech offers Kronos/UKG implementation, support, attendance reconciliation and payroll integration services tailored for Indian SMEs and enterprise clients. Low setup, high impact.</p>
+
+            <div className="mt-6 flex gap-4">
+              <a href="#contact" className="inline-block bg-slate-800 text-white px-6 py-3 rounded-md font-medium">Get a Free Consultation</a>
+              <a href="#services" className="inline-block border border-slate-300 px-6 py-3 rounded-md">View Services</a>
+            </div>
+
+            <div className="mt-8 grid grid-cols-2 gap-4">
+              <div className="bg-white rounded-lg p-4 shadow-sm">
+                <h4 className="text-sm font-semibold">Quick Setup</h4>
+                <p className="text-xs text-gray-500">Get Kronos rules mapped & running in weeks.</p>
+              </div>
+              <div className="bg-white rounded-lg p-4 shadow-sm">
+                <h4 className="text-sm font-semibold">Remote Support</h4>
+                <p className="text-xs text-gray-500">24x7 remote ticket handling for uptime-critical clients.</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-gradient-to-tr from-slate-800 to-slate-600 rounded-2xl p-6 text-white shadow-lg">
+            <h3 className="text-2xl font-bold">Why SmartTime?</h3>
+            <ul className="mt-4 space-y-3 text-sm">
+              <li>• Experienced Kronos consultants</li>
+              <li>• Punch exception & payroll ready</li>
+              <li>• Biometric & Genetec integration</li>
+              <li>• Affordable AMC options</li>
+            </ul>
+
+            <div className="mt-6 bg-white bg-opacity-10 p-4 rounded-md">
+              <p className="text-xs">Estimate for small business (up to 200 employees):</p>
+              <p className="mt-2 text-lg font-semibold">₹30,000 – ₹50,000 / month</p>
+            </div>
+          </div>
+        </section>
+
+        {/* SERVICES */}
+        <section id="services" className="mt-16">
+          <h3 className="text-2xl font-bold">Services</h3>
+          <p className="text-gray-600 mt-2">Comprehensive Kronos & attendance services — from daily support to full implementations.</p>
+
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="bg-white p-6 rounded-lg shadow-sm">
+              <h4 className="font-semibold">Kronos Support & AMC</h4>
+              <p className="mt-2 text-sm text-gray-500">Daily punch monitoring, exception resolution, weekly audits and monthly payroll preparation.</p>
+            </div>
+            <div className="bg-white p-6 rounded-lg shadow-sm">
+              <h4 className="font-semibold">Implementation & Rule Configuration</h4>
+              <p className="mt-2 text-sm text-gray-500">End-to-end Kronos setup: pay rules, accruals, schedules and integrations.</p>
+            </div>
+            <div className="bg-white p-6 rounded-lg shadow-sm">
+              <h4 className="font-semibold">Biometric & Genetec Integration</h4>
+              <p className="mt-2 text-sm text-gray-500">Device setup, troubleshooting and realtime sync with Kronos.</p>
+            </div>
+          </div>
+        </section>
+
+        {/* PRICING */}
+        <section id="pricing" className="mt-16">
+          <h3 className="text-2xl font-bold">Pricing</h3>
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="p-6 border rounded-lg bg-white shadow-sm">
+              <h4 className="text-lg font-semibold">Starter</h4>
+              <p className="text-sm text-gray-500 mt-2">Up to 200 employees</p>
+              <p className="mt-4 font-bold">₹30,000 – ₹50,000 / month</p>
+              <ul className="mt-4 text-sm text-gray-600 space-y-2">
+                <li>• Punch monitoring</li>
+                <li>• Monthly payroll file</li>
+                <li>• Basic device support</li>
+              </ul>
+            </div>
+
+            <div className="p-6 border rounded-lg bg-white shadow-sm">
+              <h4 className="text-lg font-semibold">Growth</h4>
+              <p className="text-sm text-gray-500 mt-2">200–1000 employees</p>
+              <p className="mt-4 font-bold">₹50,000 – ₹1,20,000 / month</p>
+              <ul className="mt-4 text-sm text-gray-600 space-y-2">
+                <li>• Advanced rule configs</li>
+                <li>• Weekly audits</li>
+                <li>• Onsite visits (as needed)</li>
+              </ul>
+            </div>
+
+            <div className="p-6 border rounded-lg bg-white shadow-sm">
+              <h4 className="text-lg font-semibold">Enterprise</h4>
+              <p className="text-sm text-gray-500 mt-2">1000+ employees</p>
+              <p className="mt-4 font-bold">Custom Pricing</p>
+              <ul className="mt-4 text-sm text-gray-600 space-y-2">
+                <li>• Full implementation</li>
+                <li>• SLAs & Dedicated Support</li>
+                <li>• Integration & Customization</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        {/* ABOUT */}
+        <section id="about" className="mt-16 bg-white p-6 rounded-lg shadow-sm">
+          <h3 className="text-2xl font-bold">About Pawan Kumar</h3>
+          <p className="mt-2 text-gray-600">Founder & Lead Consultant — 6+ years experience working with Kronos WFC and biometric integrations. Based in Bijnor, UP, providing both local and global Kronos support.</p>
+
+          <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="p-4 bg-gray-50 rounded">
+              <h5 className="font-semibold">Expertise</h5>
+              <p className="text-sm text-gray-500 mt-1">Pay rules, shift scheduling, accruals, exception handling.</p>
+            </div>
+            <div className="p-4 bg-gray-50 rounded">
+              <h5 className="font-semibold">Approach</h5>
+              <p className="text-sm text-gray-500 mt-1">Hands-on, measurable improvements, quick onboarding.</p>
+            </div>
+            <div className="p-4 bg-gray-50 rounded">
+              <h5 className="font-semibold">Mission</h5>
+              <p className="text-sm text-gray-500 mt-1">Make workforce administration simple and error-free.</p>
+            </div>
+          </div>
+        </section>
+
+        {/* CONTACT */}
+        <section id="contact" className="mt-16">
+          <h3 className="text-2xl font-bold">Contact Us</h3>
+          <p className="text-gray-600 mt-2">Ready to reduce payroll headaches? Send a message and we'll schedule a free consultation.</p>
+
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <form className="space-y-4 bg-white p-6 rounded-lg shadow-sm">
+              <div>
+                <label className="block text-sm font-medium text-gray-700">Name</label>
+                <input type="text" className="mt-1 block w-full border rounded-md px-3 py-2" placeholder="Your name" />
+              </div>
+              <div>
+                <label className="block text-sm font-medium text-gray-700">Email</label>
+                <input type="email" className="mt-1 block w-full border rounded-md px-3 py-2" placeholder="you@example.com" />
+              </div>
+              <div>
+                <label className="block text-sm font-medium text-gray-700">Company</label>
+                <input type="text" className="mt-1 block w-full border rounded-md px-3 py-2" placeholder="Company name" />
+              </div>
+              <div>
+                <label className="block text-sm font-medium text-gray-700">Message</label>
+                <textarea className="mt-1 block w-full border rounded-md px-3 py-2 h-28" placeholder="Tell us about your Kronos requirement..."></textarea>
+              </div>
+              <div>
+                <button type="submit" className="bg-slate-800 text-white px-5 py-2 rounded-md">Send Message</button>
+              </div>
+            </form>
+
+            <div className="p-6 bg-white rounded-lg shadow-sm">
+              <h4 className="font-semibold">Get in touch</h4>
+              <p className="text-sm text-gray-600 mt-2">Pawan Kumar — Founder</p>
+              <p className="text-sm text-gray-600">Bijnor, Uttar Pradesh</p>
+              <p className="text-sm text-gray-600 mt-4">Phone: +91-XXXXXXXXXX</p>
+              <p className="text-sm text-gray-600">Email: hello@smarttimehr.tech</p>
+
+              <div className="mt-6">
+                <h5 className="font-semibold">Opening Hours</h5>
+                <p className="text-sm text-gray-600">Mon - Sat: 9:30 AM - 6:30 PM</p>
+              </div>
+
+              <div className="mt-6">
+                <h5 className="font-semibold">Follow Us</h5>
+                <div className="flex gap-3 mt-2">
+                  <a className="text-sm text-slate-600">LinkedIn</a>
+                  <a className="text-sm text-slate-600">Upwork</a>
+                  <a className="text-sm text-slate-600">Fiverr</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer className="mt-16 py-8 text-center text-sm text-gray-500">
+          © {new Date().getFullYear()} SmartTime HR Tech — All rights reserved.
+        </footer>
+      </main>
+    </div>
+  );
+}
